@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUS BOOK</title>
+
+    <style>
+        body {
+            background-color: white;
+        }
+
+        .box {
+    background-color: #c58cff;
+    border: 2px solid red;
+    height: 700px;
+    width: 400px;
+    margin: 30px auto;
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+.box p {
+    margin: 18px 0;
+}
+
+.box h3 {
+    margin: 25px 0;
+}
+
+.save {
+    margin-top: 20px;
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>Welcome Bus Booking<br>System</h1>
+
+        <h3>User Informations</h3>
+
+        <p>
+            User Name:
+            <input type="text">
+        </p><br
+
+        <p>
+            Address:
+            <select>
+                <option value="">Ghaziabad</option>
+                <option value="">Delhi</option>
+                <option value="">Chennai</option>
+                <option value="">Bangalore</option>
+                <option value="">Noida</option>
+                <option value="">Kolkata</option>
+                <option value="">Srinagar</option>
+            </select>
+        </p>
+
+        <p>
+            User Age:
+            <input type="number">
+        </p>
+
+        <p>
+            User Aadhar No
+            <input type="text">
+        </p>
+
+        <h3>Bus Booking Options</h3>
+
+        <p>
+            Select Bus options:
+            AC BUS
+            <input type="radio" name="bus">
+
+            NON AC BUS
+            <input type="radio" name="bus">
+        </p>
+
+        <p>
+            Select your seat
+            <select>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+        </p>
+
+        <button class="save">Click for Save</button>
+
+    </div>
+
+</body>
+</html>
