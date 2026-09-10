@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shop</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .cart {
+            margin: 30px auto;
+            padding: 20px;
+            width: 300px;
+            background-color: rgb(242, 154, 147);
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <script>
+
+        let tea = 120;
+        let coffee = 500;
+        let rice = 600;
+        let sugar = 700;
+
+        let product = prompt("Enter product name:");
+        let quantity = prompt("Enter quantity:");
+
+        let price = 0;
+
+        if (product == "tea") {
+            price = tea;
+        }
+        else if (product == "coffee") {
+            price = coffee;
+        }
+        else if (product == "rice") {
+            price = rice;
+        }
+        else if (product == "sugar") {
+            price = sugar;
+        }
+        else {
+            alert("Product not available");
+        }
+
+        let total = price * quantity;
+
+        document.getElementById("cart").innerHTML =
+            product +  quantity  + total;
+
+        document.getElementById("total").innerHTML =
+            "Your Total Amount is :" + total;
+
+    </script>
+
+</body>
+</html>
