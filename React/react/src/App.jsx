@@ -1,14 +1,33 @@
-import React from 'react'
-import Book from './components/Book'
-import Chemistry from './components/Chemistry'
+import React from "react";
+import Student from "./components/student";
 
 const App = () => {
   return (
-    <div>
-     <Book/> 
-    
-    </div>
-  )
-}
+    <div
+      style={{
+        display: "flex",
+        gap: "10px",
+      }}
+    >
+      <Student
+        name="Ishank"
+        rollno="87"
+        class="B1"
+      />
 
-export default App
+      <Student
+        name="Deepak"
+        rollno="88"
+        class="B1"
+      />
+
+      <Student
+        name="Pankaj"
+        rollno="89"
+        class="B1"
+      />
+    </div>
+  );
+};
+
+export default App;
